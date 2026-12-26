@@ -1,4 +1,6 @@
 # content-distribution-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-automatelab-tech-content-distribution-mcp-7ba722ef/badge.svg)](https://www.tensorblock.co/mcp/servers/github-automatelab-tech-content-distribution-mcp-7ba722ef)
+
 
 **Publish your content everywhere—without rewriting for every platform.**
 
